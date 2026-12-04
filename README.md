@@ -5,3 +5,4 @@ main: โค้ดที่พร้อมใช้งาน
 - bugfix/*: แก้ข้อผิดพลาด
 รวมเข้า main หลังตรวจสอบแล้ว
 Welcome
+- ทดสอบ GitHub Actions CI
